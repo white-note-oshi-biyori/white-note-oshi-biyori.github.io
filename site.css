@@ -1,0 +1,84 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color: #1d2936;
+  background: #f4f7fb;
+  font: 100%/1.8 system-ui, -apple-system, BlinkMacSystemFont, "Hiragino Sans", Meiryo, sans-serif;
+}
+
+body {
+  margin: 0;
+}
+
+.layout {
+  width: min(100% - 2rem, 46rem);
+  margin: 2rem auto 4rem;
+}
+
+.site-header {
+  padding: 0 0.25rem 0.8rem;
+  font-weight: 650;
+}
+
+.content {
+  padding: clamp(1.15rem, 5vw, 3rem);
+  background: #ffffff;
+  border: 1px solid #dce4ed;
+  border-radius: 0.9rem;
+  overflow-wrap: anywhere;
+}
+
+h1, h2 {
+  line-height: 1.45;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.55rem, 5vw, 2.4rem);
+}
+
+h2 {
+  margin: 2rem 0 0.6rem;
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0.65rem 0;
+}
+
+.updated {
+  margin: -0.55rem 0 1.5rem;
+  color: #45566a;
+  font-size: 0.95rem;
+}
+
+a {
+  color: #245687;
+  text-underline-offset: 0.18em;
+}
+
+a:focus-visible {
+  outline: 2px solid #245687;
+  outline-offset: 3px;
+}
+
+ul {
+  padding-inline-start: 1.55rem;
+}
+
+.page-links {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.page-links a {
+  display: block;
+  padding: 0.65rem 0;
+}
+
+.page-links li + li {
+  border-top: 1px solid #dce4ed;
+}
